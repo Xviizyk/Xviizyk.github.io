@@ -1,6 +1,6 @@
 {
-  "activity_hash": "a5645dcf42953841fe4fe64228807e0bb22562cb868efe94f1114f28c1f10b55",
-  "last_commit_sha": "24cb6407aef7fcf4b3a225d3369914b49ac16fa3",
+  "activity_hash": "788871978a154037c69f97ed2b036e57b13e5712d270eb722ae781d6eadab7d6",
+  "last_commit_sha": "a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
   "profile": {
     "login": "Xviizyk",
     "id": 207148662,
@@ -45,10 +45,10 @@
     "stars": 2,
     "forks": 0,
     "watchers": 2,
-    "size": 11890,
+    "size": 15654,
     "prs": 1,
     "issues": 0,
-    "commits": 78
+    "commits": 79
   },
   "repos": [
     {
@@ -340,13 +340,13 @@
       "deployments_url": "https://api.github.com/repos/Xviizyk/JustCity/deployments",
       "created_at": "2026-11-12T04:40:40Z",
       "updated_at": "2026-11-22T21:30:39Z",
-      "pushed_at": "2026-11-26T18:41:10Z",
+      "pushed_at": "2026-12-02T15:20:47Z",
       "git_url": "git://github.com/Xviizyk/JustCity.git",
       "ssh_url": "git@github.com:Xviizyk/JustCity.git",
       "clone_url": "https://github.com/Xviizyk/JustCity.git",
       "svn_url": "https://github.com/Xviizyk/JustCity",
       "homepage": null,
-      "size": 751,
+      "size": 4508,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "C#",
@@ -924,13 +924,13 @@
       "deployments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/deployments",
       "created_at": "2025-10-28T06:11:45Z",
       "updated_at": "2026-11-21T17:36:49Z",
-      "pushed_at": "2026-12-01T11:46:24Z",
+      "pushed_at": "2026-12-02T09:31:01Z",
       "git_url": "git://github.com/Xviizyk/Xviizyk.github.io.git",
       "ssh_url": "git@github.com:Xviizyk/Xviizyk.github.io.git",
       "clone_url": "https://github.com/Xviizyk/Xviizyk.github.io.git",
       "svn_url": "https://github.com/Xviizyk/Xviizyk.github.io",
       "homepage": "https://xviizyk.github.io/",
-      "size": 389,
+      "size": 396,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -973,20 +973,26 @@
     }
   ],
   "languages": {
-    "JavaScript": 592245,
-    "CSS": 16634,
-    "HTML": 20343,
-    "Shell": 8331,
-    "Go": 270786,
+    "C#": 374121,
+    "GDShader": 273,
     "Python": 190006,
+    "Shell": 8331,
+    "Batchfile": 4082,
+    "JavaScript": 592245,
+    "Go": 270786,
     "PowerShell": 11522,
     "C++": 119558,
-    "Java": 3299,
+    "HTML": 20343,
     "CMake": 65740,
-    "C#": 152295,
-    "Batchfile": 4082
+    "Java": 3299,
+    "CSS": 16634
   },
   "recent_commits": [
+    {
+      "url": "https://github.com/Xviizyk/JustCity/commit/a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
+      "repo": "Xviizyk/JustCity",
+      "message": "Add main menu audio track (Secluded - dnrbne.mp3), Add mp3 import configuration with non-looping AudioStreamMP3 remap and 4-beat bar settings (Secluded - dnrbne.mp3.import), Add canvas_item dissolve shader with instance uniform progress (0..1), source_color uniform and diagonal UV step alpha mask (Splash.gdshader, Splash.gdshader.uid), Add splash logo sprite sheet texture and CompressedTexture2D import config (Notcore-games-logo-full.png, Notcore-games-logo-full.png.import), Add 120fps non-looping SpriteFrames resource slicing 288 590x160 AtlasTexture frames (Nocore-games-logo-full.tres), Add Splash Node2D scene binding Logo AnimatedSprite2D, CanvasLayer LogoDissapearer ColorRect with Splash shader material, 3.0s DissapearingDuration and MainMenuScene pointing to Level (Splash.tscn), Add Splash script playing default Logo animation, advancing shader progress parameter after AnimationFinished over DissapearingDuration, awaiting SceneTreeTimer and switching to MainMenuScene via CallDeferred (Splash.cs, Splash.cs.uid), Change Main scene to remove Background Control, BackgroundRect ColorRect and Level instance leaving Main Node2D and CanvasLayer (Main.tscn), Add empty Settings Node2D scene (Settings.tscn), Change Level scene to set HUD mouse_filter to ignore, enable DarkMode on Builder/Renderer and update RoadBuilder/RoadRenderer/RoadOverlay script UIDs (Level.tscn), Change project settings to add accessibility updates_per_second=100, config/version='0.1.0-dev', run/main_scene set to Splash, boot_splash bg_color without show_image, request_hdr_output, rendering viewport/hdr_2d, msaa_2d=3, default_clear_color and ctrl input action (project.godot), Change Core to unexport CurrentConfigData and CurrentSaveData, add AutosaveInterval=60.0 and LoadedVersion, add periodic autosave and NotificationWMCloseRequest saving via SaveNow/TrySave, convert secondTimer to while-loop accumulation, wrap LoadResource with BackupBroken(.bak) on corrupt data, stamp Version.GetProjectVersion and persist CurrentConfigData.CurrentCursor enum inside ChangeCursor (Core.cs), Change GodotObjectExtensions to make IsDebug null-safe via Core.Instance?.IsDebug ?? false (GodotObjectExtensions.cs), Change ConfigData to add Graphycs export group with MSAAEnabled=false (ConfigData.cs), Change ReflectSave to enable sort_keys and full_precision in Json.Stringify, throw FormatException on non-dictionary JSON in FillFromJson, skip Nil variants and null resource overwrites in FromDict, support byte/sbyte/short/ushort/uint/ulong/Vector2I/Color/Enum in ToVariant/FromVariant, provide Vector2 defaults for missing keys and guard array/collection deserialization against non-array variants (ReflectSave.cs), Change Save to guard against null Core.Instance or CurrentSaveData in SaveField and GetField (Save.cs), Change SaveData Balance property and constructor parameter from float to double (SaveData.cs), Change Seed default constructor to generate 64-bit value via cryptographic RandomNumberGenerator.GetBytes(8) instead of GD.RandRange (Seed.cs), Change VersionData to replace FromEngine with GetProjectVersion parsing application/config/version major.minor.patch-type and add ToString override omitting unknown type (VersionData.cs), Change FileUtils to cache writable BaseDir tested via probe file with OS.GetUserDataDir fallback, guard Core.Instance in Resolve and Save and remove debug UTF-8 print in Load (FileUtils.cs), Change Utils to guard Core.Instance in Tr and format ExtendedPrint with optional days, zero-padded HH:MM:SS timestamp and appended exception details (Utils.cs), Add IBuilding interface script uid (IBuilding.cs.uid), Add parameterless Structure constructor forwarding empty defaults (Structure.cs), Change RoadGraph to replace node/edge lists with WorldState, Ids and versioned RoadIndex, add WorldJson JSON serialization via System.Text.Json with RoadSaveData and AllowNamedFloatingPointLiterals and add Commit/Undo/PeekRedo/Redo with RoadDelta rollback on Apply error (RoadGraph.cs, RoadGraph.cs.uid), Add RoadWorld defining Ids, RoadDelta, ApplyResult, DrivingSide/ElevationFilterMode/JunctionDirection/GluedSide enums, Vec2/LanePoint/LanePointLocator/EndOnlyGluedLaneSectionIds/GluedSpanEntry structs, LaneSection/RoadDefinition/CrossablePath/Junction/Intersection/WorldState models, road geometry/elevation constants, CloneLane/CloneJunction/Scratch/MakeDefinition/TryBuild/DeleteAction/WithGluedSpans/PreviewApply/Apply/Revert/Reapply with fork/merge link maintenance, GetOutgoingLaneConnections and glued-span/width-change traversal helpers (RoadWorld.cs, RoadWorld.cs.uid), Add RoadCurves defining PathComponent and ConnectResult, ConnectDirectedPoints solver using collinear lines, fixed-fillet single arcs, variable single arcs, double S-arcs and Dubins LSL/LSR/RSL/RSR fallback, SmoothstepElevation, IsRampTooShort, ComputeCurvature, GeneratePointsAlongPath, AddGlueToRoadLanes and GenerateRoadLaneSectionsAlongPath (RoadCurves.cs), Add RoadConstruction defining RoadPlacementMode/LaneCreationPointType/LaneCreationPointAllowedStatus/ConstructionStepType enums, LaneCreationPoint/ConstructionStep/ConstructionAction/DraftIdAllocator types, GetRoadConstructionAction dispatch across Absolute/SnappedRoadEndIn/SnappedRoadEndOut/GluedPoint/Midpoint pairs, straight/arc/angled-end/glued-along/midpoint-to-junction builders, AttachJunctionsAtEnds band walking, SplitRoad span splitting, ApplyEndOnlyGlue and FindContinuousLanePath (RoadConstruction.cs), Add RoadIndex 48-unit spatial hash grid indexing LaneSection points and open start/end endpoints with Build, IsOpenStart/IsOpenEnd, Query and Nearest lookups (RoadIndex.cs, RoadIndex.cs.uid), Add RoadSnapper providing Absolute, Snap across continuous glued chains, open ends with window matching and lane-direction adoption, midpoints and glued sides, world-axis and chord angle ray snapping, GetPathComponentsForCurvyRoadPlacement, GetPathComponentsForStraightArcRoadPlacement and CreateArcToAbsolute (RoadSnapper.cs, RoadSnapper.cs.uid), Add RoadValidation defining Conflict and PlacementResult, Evaluate checking action existence, prohibited ramps, SelfIntersects, draft-vs-draft and spatial-index existing-lane overlaps with connected-chain exemption, TerrainBlocked centerline/edge probes and player balance alongside GetLanePaidCost and GetConstructionActionCost (RoadValidation.cs, RoadValidation.cs.uid), Change RoadBuilder to replace legacy subtools with WorldState Draft/PlacementResult/PreviewApply pipeline, add LanesBackward, forward/backward lane input actions, Ctrl/build-type grid snapping, 4-level elevation cycling, step-back trail, rect/nearest ClearMode, Undo/Redo via Network RoadDelta, TerrainObject blocking and SnapSound/PlaceSound/DenySound/ClearSound playback (RoadBuilder.cs, RoadBuilder.cs.uid), Change RoadRenderer to define RoadRenderLayerKind, light/dark ThemePalette, RenderPolygon/RenderCircle/RoadRenderOutput, dependency-tracked lane/junction/intersection caching, Douglas-Peucker ribbon simplification, elevation splitting, elevated shadow polygons, dashed/solid dividers, host-lead smoothed attachment tapers, weave-pair bridging, give-way lines, traffic lights and direction arrows (RoadRenderer.cs, RoadRenderer.cs.uid), Change RoadOverlay to render scratch-applied draft sidewalk/tarmac/markings polygons, conflict existing/draft overlays, snap markers for Absolute/SnappedRoadEnd/GluedPoint/Midpoint, 4-way directional dashed guides, local snap grid, clear drag rect and hover highlights, lane direction glyphs and elevation level glyphs while hiding legacy text labels (RoadOverlay.cs, RoadOverlay.cs.uid), Delete legacy RoadGeometry, RoadCorners and RoadGrid geometry helpers (RoadGeometry.cs, RoadGeometry.cs.uid, RoadCorners.cs, RoadCorners.cs.uid, RoadGrid.cs, RoadGrid.cs.uid), Delete legacy RoadGraph Arm, ClearPlan, Link, RoadEdge, RoadEdit, RoadJunction, RoadLinks and RoadSnap classes (Arm.cs, Arm.cs.uid, ClearPlan.cs, ClearPlan.cs.uid, Link.cs, Link.cs.uid, RoadEdge.cs, RoadEdge.cs.uid, RoadEdit.cs, RoadEdit.cs.uid, RoadJunction.cs, RoadJunction.cs.uid, RoadLinks.cs, RoadLinks.cs.uid, RoadSnap.cs, RoadSnap.cs.uid), Delete legacy BuildTool, ClearTool, ParallelTool, RoadHistory, RoadSnapper, RoadTool and TurnTool builder classes (BuildTool.cs, BuildTool.cs.uid, ClearTool.cs, ClearTool.cs.uid, ParallelTool.cs, ParallelTool.cs.uid, RoadHistory.cs, RoadHistory.cs.uid, RoadSnapper.cs, RoadSnapper.cs.uid, RoadTool.cs, RoadTool.cs.uid, TurnTool.cs, TurnTool.cs.uid), Add prototype MapGenerator supporting finite radius and camera-rect chunked infinite generation, CombineChunkSeed, weighted Forest/Lake/Mountain/Ravine biomes, FastNoiseLite/Chaikin layered polygon generation and curved lake-to-lake rivers (MapGenerator.cs, MapGenerator.cs.uid), Add TerrainColor resource storing 4-shade palettes per TerrainType (TerrainColor.cs, TerrainColor.cs.uid), Add TerrainObject Node2D building layered Polygon2Ds, base z-indices, BoundingRadius and ContainsGlobalPoint hit-testing (TerrainObject.cs, TerrainObject.cs.uid), Add TerrainType enum for Lake, Mountain, River, Ravine and Forest (TerrainType.cs, TerrainType.cs.uid), Change Interface to add BalanceAnimationSpeed exponential smoothing towards SaveData.Balance, initialize targets in _Ready and guard null SaveData and BalanceLabel (Interface.cs), Change InputHandler to unify build/pan bindings via LmbMovement, accumulate _panAccum before exceeding PanThreshold, add Ctrl modifier tracking, reset modifiers/pan/clearing on focus loss, filter wheel zoom events, gate lane changes on Builder.Active and enable Undo/Redo outside debug mode (InputHandler.cs), Change Movement to add null guards on Camera/ConfigData/SaveData/InputHandlerer, fix initial zoom level calculation with 3f multiplier, guard Zoom with CanZoom, prevent zero-zoom division in MoveCamera/KeyboardMove/SmoothZoom and reset drag velocity on pan start (Movement.cs), Change TestSomething to guard IsDebug and null SaveData and increment Balance by 60.0*delta per frame (TestSomething.cs)"
+    },
     {
       "url": "https://github.com/Xviizyk/JustCity/commit/24cb6407aef7fcf4b3a225d3369914b49ac16fa3",
       "repo": "Xviizyk/JustCity",
@@ -1011,11 +1017,6 @@
       "url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/d4eb2e4c2fbe811385e61eb5758913b8322f3568",
       "repo": "Xviizyk/Xviizyk.github.io",
       "message": "Initial commit"
-    },
-    {
-      "url": "https://github.com/Xviizyk/JustCity/commit/aae572ece59f809fcd07fc309986814affc02cff",
-      "repo": "Xviizyk/JustCity",
-      "message": "Add RoadGraph as road container with node/edge lists, poly and bounds caches, intersection edge splitting, Near/Snap/OnLane/ArmsAtPoint queries and RoadChanged invalidation (RoadGraph.cs), Add RoadJunction resource storing Id/Position/Level/LinkData/CustomLinks (RoadJunction.cs), Add RoadEdge resource with start/end node and arm ids, lanes/lane width/one-way/width/level and CurveData serialization (RoadEdge.cs), Add Arm wrapper computing origin, outward tangent, half width, reach, lane counts and Covers/LanePoint helpers (Arm.cs), Add Link readonly record struct for from/to arm and lane (Link.cs), Add RoadSnap capturing position/foot/direction/node/edge/free/lane/flow for builder snapping (RoadSnap.cs), Add RoadLinks generating default lane links by turn angle, mapping lanes, fixing coverage, validating exits/entries/reachability and sanitizing saved link data (RoadLinks.cs), Add ClearPlan clipping each edge polyline against a rect, tracking inside/outside offsets, cut points and accumulating cost/length with bridge multiplier (ClearPlan.cs), Add RoadEdit journal holding added/removed/built edges, added/removed nodes and per-node link before/after snapshots for undo/redo (RoadEdit.cs), Add RoadGeometry helpers for line/arc/arc-curve/hermite/reverse curves, tessellated polylines, length/bounds, nearest/point-at/tangent-at, sub/offset, segment intersection and min radius (RoadGeometry.cs), Add RoadCorners sorting arms by angle, skipping near-parallel pairs, filleting corners with clamped touch radius and fanning rim triangles (RoadCorners.cs), Add RoadGrid routing with 8 directions, two-leg solve, optional heading-constrained first leg and turn rounding by radius (RoadGrid.cs), Move road builder into Tool layer keeping input/modes/cost while delegating drawing to renderer and HUD to overlay (RoadBuilder.cs), Add RoadRenderer drawing road polylines, corner fills, rims and debug output from graph version (RoadRenderer.cs), Add RoadOverlay updating Info/Error/Level/Hint labels from builder state (RoadOverlay.cs), Delete clear mode with rect selection, plan preview, commit and cost deduction (RoadBuilder.Clear.cs), Delete parallel mode with reference segment, offset polyline, gap stepping and validation (RoadBuilder.Parallel.cs), Delete turn mode with markers, link toggling and reset (RoadBuilder.Turns.cs), Change Builder node to wire Renderer, Overlay and InputHandlerer and add Renderer/Overlay/Texts children with Info/Error/Level/Hint labels (Level.tscn), Change Movement node to take InputHandlerer pointing at Player/Input (Level.tscn), Change Test node script from TestBalance to TestSomething (Level.tscn), Change SaveData road network field to RoadGraph and add Seed field with matching constructor (SaveData.cs), Add Seed resource generating ulong via GD.RandRange with fixed-value constructor (Seed.cs), Add Version.FromEngine reading major/minor/patch/status from Engine.GetVersionInfo (VersionData.cs), Change Core exit to stamp engine version into save before saving (Core.cs), Rename RecurseSave to ReflectSave and switch dictionaries/arrays/method args to collection expressions (ReflectSave.cs), Add GodotObject extensions for IsDebug, CurrentSaveData and CurrentConfigData via Core.Instance (GodotObjectExtensions.cs), Change FileUtils load to print decoded content when debug (FileUtils.cs)"
     },
     {
       "url": "https://github.com/Xviizyk/cosight/commit/a5005307b057941b7d816be3da887cf150f191fd",
@@ -2901,6 +2902,11 @@
     },
     {
       "date": "2026-12-02",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0
     }
@@ -2976,13 +2982,13 @@
         "deployments_url": "https://api.github.com/repos/Xviizyk/JustCity/deployments",
         "created_at": "2026-11-12T04:40:40Z",
         "updated_at": "2026-11-22T21:30:39Z",
-        "pushed_at": "2026-11-26T18:41:10Z",
+        "pushed_at": "2026-12-02T15:20:47Z",
         "git_url": "git://github.com/Xviizyk/JustCity.git",
         "ssh_url": "git@github.com:Xviizyk/JustCity.git",
         "clone_url": "https://github.com/Xviizyk/JustCity.git",
         "svn_url": "https://github.com/Xviizyk/JustCity",
         "homepage": null,
-        "size": 751,
+        "size": 4508,
         "stargazers_count": 0,
         "watchers_count": 0,
         "language": "C#",
@@ -3024,6 +3030,88 @@
         }
       },
       "commits": [
+        {
+          "sha": "a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
+          "node_id": "C_kwDOVrcDvdoAKGE1YzlkMjNlYmZmNTVkNGRjYmRiZWI2Y2JlNjZhODU0NGViM2RlYjM",
+          "commit": {
+            "author": {
+              "name": "Xviizyk",
+              "email": "artursarture@gmail.com",
+              "date": "2026-12-02T15:17:54Z"
+            },
+            "committer": {
+              "name": "Xviizyk",
+              "email": "artursarture@gmail.com",
+              "date": "2026-12-02T15:17:54Z"
+            },
+            "message": "Add main menu audio track (Secluded - dnrbne.mp3), Add mp3 import configuration with non-looping AudioStreamMP3 remap and 4-beat bar settings (Secluded - dnrbne.mp3.import), Add canvas_item dissolve shader with instance uniform progress (0..1), source_color uniform and diagonal UV step alpha mask (Splash.gdshader, Splash.gdshader.uid), Add splash logo sprite sheet texture and CompressedTexture2D import config (Notcore-games-logo-full.png, Notcore-games-logo-full.png.import), Add 120fps non-looping SpriteFrames resource slicing 288 590x160 AtlasTexture frames (Nocore-games-logo-full.tres), Add Splash Node2D scene binding Logo AnimatedSprite2D, CanvasLayer LogoDissapearer ColorRect with Splash shader material, 3.0s DissapearingDuration and MainMenuScene pointing to Level (Splash.tscn), Add Splash script playing default Logo animation, advancing shader progress parameter after AnimationFinished over DissapearingDuration, awaiting SceneTreeTimer and switching to MainMenuScene via CallDeferred (Splash.cs, Splash.cs.uid), Change Main scene to remove Background Control, BackgroundRect ColorRect and Level instance leaving Main Node2D and CanvasLayer (Main.tscn), Add empty Settings Node2D scene (Settings.tscn), Change Level scene to set HUD mouse_filter to ignore, enable DarkMode on Builder/Renderer and update RoadBuilder/RoadRenderer/RoadOverlay script UIDs (Level.tscn), Change project settings to add accessibility updates_per_second=100, config/version='0.1.0-dev', run/main_scene set to Splash, boot_splash bg_color without show_image, request_hdr_output, rendering viewport/hdr_2d, msaa_2d=3, default_clear_color and ctrl input action (project.godot), Change Core to unexport CurrentConfigData and CurrentSaveData, add AutosaveInterval=60.0 and LoadedVersion, add periodic autosave and NotificationWMCloseRequest saving via SaveNow/TrySave, convert secondTimer to while-loop accumulation, wrap LoadResource with BackupBroken(.bak) on corrupt data, stamp Version.GetProjectVersion and persist CurrentConfigData.CurrentCursor enum inside ChangeCursor (Core.cs), Change GodotObjectExtensions to make IsDebug null-safe via Core.Instance?.IsDebug ?? false (GodotObjectExtensions.cs), Change ConfigData to add Graphycs export group with MSAAEnabled=false (ConfigData.cs), Change ReflectSave to enable sort_keys and full_precision in Json.Stringify, throw FormatException on non-dictionary JSON in FillFromJson, skip Nil variants and null resource overwrites in FromDict, support byte/sbyte/short/ushort/uint/ulong/Vector2I/Color/Enum in ToVariant/FromVariant, provide Vector2 defaults for missing keys and guard array/collection deserialization against non-array variants (ReflectSave.cs), Change Save to guard against null Core.Instance or CurrentSaveData in SaveField and GetField (Save.cs), Change SaveData Balance property and constructor parameter from float to double (SaveData.cs), Change Seed default constructor to generate 64-bit value via cryptographic RandomNumberGenerator.GetBytes(8) instead of GD.RandRange (Seed.cs), Change VersionData to replace FromEngine with GetProjectVersion parsing application/config/version major.minor.patch-type and add ToString override omitting unknown type (VersionData.cs), Change FileUtils to cache writable BaseDir tested via probe file with OS.GetUserDataDir fallback, guard Core.Instance in Resolve and Save and remove debug UTF-8 print in Load (FileUtils.cs), Change Utils to guard Core.Instance in Tr and format ExtendedPrint with optional days, zero-padded HH:MM:SS timestamp and appended exception details (Utils.cs), Add IBuilding interface script uid (IBuilding.cs.uid), Add parameterless Structure constructor forwarding empty defaults (Structure.cs), Change RoadGraph to replace node/edge lists with WorldState, Ids and versioned RoadIndex, add WorldJson JSON serialization via System.Text.Json with RoadSaveData and AllowNamedFloatingPointLiterals and add Commit/Undo/PeekRedo/Redo with RoadDelta rollback on Apply error (RoadGraph.cs, RoadGraph.cs.uid), Add RoadWorld defining Ids, RoadDelta, ApplyResult, DrivingSide/ElevationFilterMode/JunctionDirection/GluedSide enums, Vec2/LanePoint/LanePointLocator/EndOnlyGluedLaneSectionIds/GluedSpanEntry structs, LaneSection/RoadDefinition/CrossablePath/Junction/Intersection/WorldState models, road geometry/elevation constants, CloneLane/CloneJunction/Scratch/MakeDefinition/TryBuild/DeleteAction/WithGluedSpans/PreviewApply/Apply/Revert/Reapply with fork/merge link maintenance, GetOutgoingLaneConnections and glued-span/width-change traversal helpers (RoadWorld.cs, RoadWorld.cs.uid), Add RoadCurves defining PathComponent and ConnectResult, ConnectDirectedPoints solver using collinear lines, fixed-fillet single arcs, variable single arcs, double S-arcs and Dubins LSL/LSR/RSL/RSR fallback, SmoothstepElevation, IsRampTooShort, ComputeCurvature, GeneratePointsAlongPath, AddGlueToRoadLanes and GenerateRoadLaneSectionsAlongPath (RoadCurves.cs), Add RoadConstruction defining RoadPlacementMode/LaneCreationPointType/LaneCreationPointAllowedStatus/ConstructionStepType enums, LaneCreationPoint/ConstructionStep/ConstructionAction/DraftIdAllocator types, GetRoadConstructionAction dispatch across Absolute/SnappedRoadEndIn/SnappedRoadEndOut/GluedPoint/Midpoint pairs, straight/arc/angled-end/glued-along/midpoint-to-junction builders, AttachJunctionsAtEnds band walking, SplitRoad span splitting, ApplyEndOnlyGlue and FindContinuousLanePath (RoadConstruction.cs), Add RoadIndex 48-unit spatial hash grid indexing LaneSection points and open start/end endpoints with Build, IsOpenStart/IsOpenEnd, Query and Nearest lookups (RoadIndex.cs, RoadIndex.cs.uid), Add RoadSnapper providing Absolute, Snap across continuous glued chains, open ends with window matching and lane-direction adoption, midpoints and glued sides, world-axis and chord angle ray snapping, GetPathComponentsForCurvyRoadPlacement, GetPathComponentsForStraightArcRoadPlacement and CreateArcToAbsolute (RoadSnapper.cs, RoadSnapper.cs.uid), Add RoadValidation defining Conflict and PlacementResult, Evaluate checking action existence, prohibited ramps, SelfIntersects, draft-vs-draft and spatial-index existing-lane overlaps with connected-chain exemption, TerrainBlocked centerline/edge probes and player balance alongside GetLanePaidCost and GetConstructionActionCost (RoadValidation.cs, RoadValidation.cs.uid), Change RoadBuilder to replace legacy subtools with WorldState Draft/PlacementResult/PreviewApply pipeline, add LanesBackward, forward/backward lane input actions, Ctrl/build-type grid snapping, 4-level elevation cycling, step-back trail, rect/nearest ClearMode, Undo/Redo via Network RoadDelta, TerrainObject blocking and SnapSound/PlaceSound/DenySound/ClearSound playback (RoadBuilder.cs, RoadBuilder.cs.uid), Change RoadRenderer to define RoadRenderLayerKind, light/dark ThemePalette, RenderPolygon/RenderCircle/RoadRenderOutput, dependency-tracked lane/junction/intersection caching, Douglas-Peucker ribbon simplification, elevation splitting, elevated shadow polygons, dashed/solid dividers, host-lead smoothed attachment tapers, weave-pair bridging, give-way lines, traffic lights and direction arrows (RoadRenderer.cs, RoadRenderer.cs.uid), Change RoadOverlay to render scratch-applied draft sidewalk/tarmac/markings polygons, conflict existing/draft overlays, snap markers for Absolute/SnappedRoadEnd/GluedPoint/Midpoint, 4-way directional dashed guides, local snap grid, clear drag rect and hover highlights, lane direction glyphs and elevation level glyphs while hiding legacy text labels (RoadOverlay.cs, RoadOverlay.cs.uid), Delete legacy RoadGeometry, RoadCorners and RoadGrid geometry helpers (RoadGeometry.cs, RoadGeometry.cs.uid, RoadCorners.cs, RoadCorners.cs.uid, RoadGrid.cs, RoadGrid.cs.uid), Delete legacy RoadGraph Arm, ClearPlan, Link, RoadEdge, RoadEdit, RoadJunction, RoadLinks and RoadSnap classes (Arm.cs, Arm.cs.uid, ClearPlan.cs, ClearPlan.cs.uid, Link.cs, Link.cs.uid, RoadEdge.cs, RoadEdge.cs.uid, RoadEdit.cs, RoadEdit.cs.uid, RoadJunction.cs, RoadJunction.cs.uid, RoadLinks.cs, RoadLinks.cs.uid, RoadSnap.cs, RoadSnap.cs.uid), Delete legacy BuildTool, ClearTool, ParallelTool, RoadHistory, RoadSnapper, RoadTool and TurnTool builder classes (BuildTool.cs, BuildTool.cs.uid, ClearTool.cs, ClearTool.cs.uid, ParallelTool.cs, ParallelTool.cs.uid, RoadHistory.cs, RoadHistory.cs.uid, RoadSnapper.cs, RoadSnapper.cs.uid, RoadTool.cs, RoadTool.cs.uid, TurnTool.cs, TurnTool.cs.uid), Add prototype MapGenerator supporting finite radius and camera-rect chunked infinite generation, CombineChunkSeed, weighted Forest/Lake/Mountain/Ravine biomes, FastNoiseLite/Chaikin layered polygon generation and curved lake-to-lake rivers (MapGenerator.cs, MapGenerator.cs.uid), Add TerrainColor resource storing 4-shade palettes per TerrainType (TerrainColor.cs, TerrainColor.cs.uid), Add TerrainObject Node2D building layered Polygon2Ds, base z-indices, BoundingRadius and ContainsGlobalPoint hit-testing (TerrainObject.cs, TerrainObject.cs.uid), Add TerrainType enum for Lake, Mountain, River, Ravine and Forest (TerrainType.cs, TerrainType.cs.uid), Change Interface to add BalanceAnimationSpeed exponential smoothing towards SaveData.Balance, initialize targets in _Ready and guard null SaveData and BalanceLabel (Interface.cs), Change InputHandler to unify build/pan bindings via LmbMovement, accumulate _panAccum before exceeding PanThreshold, add Ctrl modifier tracking, reset modifiers/pan/clearing on focus loss, filter wheel zoom events, gate lane changes on Builder.Active and enable Undo/Redo outside debug mode (InputHandler.cs), Change Movement to add null guards on Camera/ConfigData/SaveData/InputHandlerer, fix initial zoom level calculation with 3f multiplier, guard Zoom with CanZoom, prevent zero-zoom division in MoveCamera/KeyboardMove/SmoothZoom and reset drag velocity on pan start (Movement.cs), Change TestSomething to guard IsDebug and null SaveData and increment Balance by 60.0*delta per frame (TestSomething.cs)",
+            "tree": {
+              "sha": "b49d1f1fe91646b47a6a85ee3138283e77c5a027",
+              "url": "https://api.github.com/repos/Xviizyk/JustCity/git/trees/b49d1f1fe91646b47a6a85ee3138283e77c5a027"
+            },
+            "url": "https://api.github.com/repos/Xviizyk/JustCity/git/commits/a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
+            "comment_count": 0,
+            "verification": {
+              "verified": false,
+              "reason": "unsigned",
+              "signature": null,
+              "payload": null,
+              "verified_at": null
+            }
+          },
+          "url": "https://api.github.com/repos/Xviizyk/JustCity/commits/a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
+          "html_url": "https://github.com/Xviizyk/JustCity/commit/a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
+          "comments_url": "https://api.github.com/repos/Xviizyk/JustCity/commits/a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3/comments",
+          "author": {
+            "login": "Xviizyk",
+            "id": 207148662,
+            "node_id": "U_kgDODFjWdg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/207148662?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Xviizyk",
+            "html_url": "https://github.com/Xviizyk",
+            "followers_url": "https://api.github.com/users/Xviizyk/followers",
+            "following_url": "https://api.github.com/users/Xviizyk/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Xviizyk/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Xviizyk/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Xviizyk/subscriptions",
+            "organizations_url": "https://api.github.com/users/Xviizyk/orgs",
+            "repos_url": "https://api.github.com/users/Xviizyk/repos",
+            "events_url": "https://api.github.com/users/Xviizyk/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Xviizyk/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "committer": {
+            "login": "Xviizyk",
+            "id": 207148662,
+            "node_id": "U_kgDODFjWdg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/207148662?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Xviizyk",
+            "html_url": "https://github.com/Xviizyk",
+            "followers_url": "https://api.github.com/users/Xviizyk/followers",
+            "following_url": "https://api.github.com/users/Xviizyk/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Xviizyk/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Xviizyk/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Xviizyk/subscriptions",
+            "organizations_url": "https://api.github.com/users/Xviizyk/orgs",
+            "repos_url": "https://api.github.com/users/Xviizyk/repos",
+            "events_url": "https://api.github.com/users/Xviizyk/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Xviizyk/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "parents": [
+            {
+              "sha": "24cb6407aef7fcf4b3a225d3369914b49ac16fa3",
+              "url": "https://api.github.com/repos/Xviizyk/JustCity/commits/24cb6407aef7fcf4b3a225d3369914b49ac16fa3",
+              "html_url": "https://github.com/Xviizyk/JustCity/commit/24cb6407aef7fcf4b3a225d3369914b49ac16fa3"
+            }
+          ]
+        },
         {
           "sha": "24cb6407aef7fcf4b3a225d3369914b49ac16fa3",
           "node_id": "C_kwDOVrcDvdoAKDI0Y2I2NDA3YWVmN2ZjZjRiM2EyMjVkMzM2OTkxNGI0OWFjMTZmYTM",
@@ -3351,88 +3439,6 @@
               "html_url": "https://github.com/Xviizyk/JustCity/commit/aae572ece59f809fcd07fc309986814affc02cff"
             }
           ]
-        },
-        {
-          "sha": "aae572ece59f809fcd07fc309986814affc02cff",
-          "node_id": "C_kwDOVrcDvdoAKGFhZTU3MmVjZTU5ZjgwOWZjZDA3ZmMzMDk5ODY4MTRhZmZjMDJjZmY",
-          "commit": {
-            "author": {
-              "name": "Xviizyk",
-              "email": "artursarture@gmail.com",
-              "date": "2026-11-22T21:28:21Z"
-            },
-            "committer": {
-              "name": "Xviizyk",
-              "email": "artursarture@gmail.com",
-              "date": "2026-11-22T21:28:21Z"
-            },
-            "message": "Add RoadGraph as road container with node/edge lists, poly and bounds caches, intersection edge splitting, Near/Snap/OnLane/ArmsAtPoint queries and RoadChanged invalidation (RoadGraph.cs), Add RoadJunction resource storing Id/Position/Level/LinkData/CustomLinks (RoadJunction.cs), Add RoadEdge resource with start/end node and arm ids, lanes/lane width/one-way/width/level and CurveData serialization (RoadEdge.cs), Add Arm wrapper computing origin, outward tangent, half width, reach, lane counts and Covers/LanePoint helpers (Arm.cs), Add Link readonly record struct for from/to arm and lane (Link.cs), Add RoadSnap capturing position/foot/direction/node/edge/free/lane/flow for builder snapping (RoadSnap.cs), Add RoadLinks generating default lane links by turn angle, mapping lanes, fixing coverage, validating exits/entries/reachability and sanitizing saved link data (RoadLinks.cs), Add ClearPlan clipping each edge polyline against a rect, tracking inside/outside offsets, cut points and accumulating cost/length with bridge multiplier (ClearPlan.cs), Add RoadEdit journal holding added/removed/built edges, added/removed nodes and per-node link before/after snapshots for undo/redo (RoadEdit.cs), Add RoadGeometry helpers for line/arc/arc-curve/hermite/reverse curves, tessellated polylines, length/bounds, nearest/point-at/tangent-at, sub/offset, segment intersection and min radius (RoadGeometry.cs), Add RoadCorners sorting arms by angle, skipping near-parallel pairs, filleting corners with clamped touch radius and fanning rim triangles (RoadCorners.cs), Add RoadGrid routing with 8 directions, two-leg solve, optional heading-constrained first leg and turn rounding by radius (RoadGrid.cs), Move road builder into Tool layer keeping input/modes/cost while delegating drawing to renderer and HUD to overlay (RoadBuilder.cs), Add RoadRenderer drawing road polylines, corner fills, rims and debug output from graph version (RoadRenderer.cs), Add RoadOverlay updating Info/Error/Level/Hint labels from builder state (RoadOverlay.cs), Delete clear mode with rect selection, plan preview, commit and cost deduction (RoadBuilder.Clear.cs), Delete parallel mode with reference segment, offset polyline, gap stepping and validation (RoadBuilder.Parallel.cs), Delete turn mode with markers, link toggling and reset (RoadBuilder.Turns.cs), Change Builder node to wire Renderer, Overlay and InputHandlerer and add Renderer/Overlay/Texts children with Info/Error/Level/Hint labels (Level.tscn), Change Movement node to take InputHandlerer pointing at Player/Input (Level.tscn), Change Test node script from TestBalance to TestSomething (Level.tscn), Change SaveData road network field to RoadGraph and add Seed field with matching constructor (SaveData.cs), Add Seed resource generating ulong via GD.RandRange with fixed-value constructor (Seed.cs), Add Version.FromEngine reading major/minor/patch/status from Engine.GetVersionInfo (VersionData.cs), Change Core exit to stamp engine version into save before saving (Core.cs), Rename RecurseSave to ReflectSave and switch dictionaries/arrays/method args to collection expressions (ReflectSave.cs), Add GodotObject extensions for IsDebug, CurrentSaveData and CurrentConfigData via Core.Instance (GodotObjectExtensions.cs), Change FileUtils load to print decoded content when debug (FileUtils.cs)",
-            "tree": {
-              "sha": "bfe3e40e840b9019ab360cac2651d7ee415571a1",
-              "url": "https://api.github.com/repos/Xviizyk/JustCity/git/trees/bfe3e40e840b9019ab360cac2651d7ee415571a1"
-            },
-            "url": "https://api.github.com/repos/Xviizyk/JustCity/git/commits/aae572ece59f809fcd07fc309986814affc02cff",
-            "comment_count": 0,
-            "verification": {
-              "verified": false,
-              "reason": "unsigned",
-              "signature": null,
-              "payload": null,
-              "verified_at": null
-            }
-          },
-          "url": "https://api.github.com/repos/Xviizyk/JustCity/commits/aae572ece59f809fcd07fc309986814affc02cff",
-          "html_url": "https://github.com/Xviizyk/JustCity/commit/aae572ece59f809fcd07fc309986814affc02cff",
-          "comments_url": "https://api.github.com/repos/Xviizyk/JustCity/commits/aae572ece59f809fcd07fc309986814affc02cff/comments",
-          "author": {
-            "login": "Xviizyk",
-            "id": 207148662,
-            "node_id": "U_kgDODFjWdg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/207148662?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Xviizyk",
-            "html_url": "https://github.com/Xviizyk",
-            "followers_url": "https://api.github.com/users/Xviizyk/followers",
-            "following_url": "https://api.github.com/users/Xviizyk/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Xviizyk/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Xviizyk/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Xviizyk/subscriptions",
-            "organizations_url": "https://api.github.com/users/Xviizyk/orgs",
-            "repos_url": "https://api.github.com/users/Xviizyk/repos",
-            "events_url": "https://api.github.com/users/Xviizyk/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Xviizyk/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "committer": {
-            "login": "Xviizyk",
-            "id": 207148662,
-            "node_id": "U_kgDODFjWdg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/207148662?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Xviizyk",
-            "html_url": "https://github.com/Xviizyk",
-            "followers_url": "https://api.github.com/users/Xviizyk/followers",
-            "following_url": "https://api.github.com/users/Xviizyk/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Xviizyk/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Xviizyk/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Xviizyk/subscriptions",
-            "organizations_url": "https://api.github.com/users/Xviizyk/orgs",
-            "repos_url": "https://api.github.com/users/Xviizyk/repos",
-            "events_url": "https://api.github.com/users/Xviizyk/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Xviizyk/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "parents": [
-            {
-              "sha": "57c233267bddfd5fa80b22cab083f406fc680ecc",
-              "url": "https://api.github.com/repos/Xviizyk/JustCity/commits/57c233267bddfd5fa80b22cab083f406fc680ecc",
-              "html_url": "https://github.com/Xviizyk/JustCity/commit/57c233267bddfd5fa80b22cab083f406fc680ecc"
-            }
-          ]
         }
       ]
     },
@@ -3506,13 +3512,13 @@
         "deployments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/deployments",
         "created_at": "2025-10-28T06:11:45Z",
         "updated_at": "2026-11-21T17:36:49Z",
-        "pushed_at": "2026-12-01T11:46:24Z",
+        "pushed_at": "2026-12-02T09:31:01Z",
         "git_url": "git://github.com/Xviizyk/Xviizyk.github.io.git",
         "ssh_url": "git@github.com:Xviizyk/Xviizyk.github.io.git",
         "clone_url": "https://github.com/Xviizyk/Xviizyk.github.io.git",
         "svn_url": "https://github.com/Xviizyk/Xviizyk.github.io",
         "homepage": "https://xviizyk.github.io/",
-        "size": 389,
+        "size": 396,
         "stargazers_count": 0,
         "watchers_count": 0,
         "language": "JavaScript",
@@ -3554,6 +3560,88 @@
         }
       },
       "commits": [
+        {
+          "sha": "f57d87c3bc87b05421dd7ea225e9c2a765e2921c",
+          "node_id": "C_kwDOQKhFy9oAKGY1N2Q4N2MzYmM4N2IwNTQyMWRkN2VhMjI1ZTljMmE3NjVlMjkyMWM",
+          "commit": {
+            "author": {
+              "name": "github-actions[bot]",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "date": "2026-12-02T09:31:00Z"
+            },
+            "committer": {
+              "name": "github-actions[bot]",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "date": "2026-12-02T09:31:00Z"
+            },
+            "message": "chore: update data.json",
+            "tree": {
+              "sha": "b11cca7c43c7f2bcadd0ec9e7ac4eb305e4e017f",
+              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/trees/b11cca7c43c7f2bcadd0ec9e7ac4eb305e4e017f"
+            },
+            "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/commits/f57d87c3bc87b05421dd7ea225e9c2a765e2921c",
+            "comment_count": 0,
+            "verification": {
+              "verified": false,
+              "reason": "unsigned",
+              "signature": null,
+              "payload": null,
+              "verified_at": null
+            }
+          },
+          "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/f57d87c3bc87b05421dd7ea225e9c2a765e2921c",
+          "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/f57d87c3bc87b05421dd7ea225e9c2a765e2921c",
+          "comments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/f57d87c3bc87b05421dd7ea225e9c2a765e2921c/comments",
+          "author": {
+            "login": "github-actions[bot]",
+            "id": 41898282,
+            "node_id": "MDM6Qm90NDE4OTgyODI=",
+            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+            "html_url": "https://github.com/apps/github-actions",
+            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+            "type": "Bot",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "committer": {
+            "login": "github-actions[bot]",
+            "id": 41898282,
+            "node_id": "MDM6Qm90NDE4OTgyODI=",
+            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+            "html_url": "https://github.com/apps/github-actions",
+            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+            "type": "Bot",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "parents": [
+            {
+              "sha": "b16acea753e97e0d9991b23c9757539e9e4e8e08",
+              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/b16acea753e97e0d9991b23c9757539e9e4e8e08",
+              "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/b16acea753e97e0d9991b23c9757539e9e4e8e08"
+            }
+          ]
+        },
         {
           "sha": "b16acea753e97e0d9991b23c9757539e9e4e8e08",
           "node_id": "C_kwDOQKhFy9oAKGIxNmFjZWE3NTNlOTdlMGQ5OTkxYjIzYzk3NTc1MzllOWU0ZThlMDg",
@@ -3879,88 +3967,6 @@
               "sha": "461fddb2eb8c1010c3211a5c161da1d9d01c11d1",
               "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/461fddb2eb8c1010c3211a5c161da1d9d01c11d1",
               "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/461fddb2eb8c1010c3211a5c161da1d9d01c11d1"
-            }
-          ]
-        },
-        {
-          "sha": "461fddb2eb8c1010c3211a5c161da1d9d01c11d1",
-          "node_id": "C_kwDOQKhFy9oAKDQ2MWZkZGIyZWI4YzEwMTBjMzIxMWE1YzE2MWRhMWQ5ZDAxYzExZDE",
-          "commit": {
-            "author": {
-              "name": "github-actions[bot]",
-              "email": "41898282+github-actions[bot]@users.noreply.github.com",
-              "date": "2026-11-29T19:00:38Z"
-            },
-            "committer": {
-              "name": "github-actions[bot]",
-              "email": "41898282+github-actions[bot]@users.noreply.github.com",
-              "date": "2026-11-29T19:00:38Z"
-            },
-            "message": "chore: update data.json",
-            "tree": {
-              "sha": "86463896af877a9b51014a4ecc7edb50cb368eea",
-              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/trees/86463896af877a9b51014a4ecc7edb50cb368eea"
-            },
-            "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/commits/461fddb2eb8c1010c3211a5c161da1d9d01c11d1",
-            "comment_count": 0,
-            "verification": {
-              "verified": false,
-              "reason": "unsigned",
-              "signature": null,
-              "payload": null,
-              "verified_at": null
-            }
-          },
-          "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/461fddb2eb8c1010c3211a5c161da1d9d01c11d1",
-          "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/461fddb2eb8c1010c3211a5c161da1d9d01c11d1",
-          "comments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/461fddb2eb8c1010c3211a5c161da1d9d01c11d1/comments",
-          "author": {
-            "login": "github-actions[bot]",
-            "id": 41898282,
-            "node_id": "MDM6Qm90NDE4OTgyODI=",
-            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-            "html_url": "https://github.com/apps/github-actions",
-            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-            "type": "Bot",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "committer": {
-            "login": "github-actions[bot]",
-            "id": 41898282,
-            "node_id": "MDM6Qm90NDE4OTgyODI=",
-            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-            "html_url": "https://github.com/apps/github-actions",
-            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-            "type": "Bot",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "parents": [
-            {
-              "sha": "8ba1775e2522f1bfd442c4a1ae4637afa0046977",
-              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/8ba1775e2522f1bfd442c4a1ae4637afa0046977",
-              "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/8ba1775e2522f1bfd442c4a1ae4637afa0046977"
             }
           ]
         }
@@ -6440,5 +6446,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-02T09:31:00.378Z"
+  "updated_at": "2026-12-03T12:00:39.225Z"
 }
