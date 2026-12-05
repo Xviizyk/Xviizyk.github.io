@@ -1,5 +1,5 @@
 {
-  "activity_hash": "a38a678be681fc597351e987de845b63cb5a3751de5a9be870f58f09774e479a",
+  "activity_hash": "836fcf9355d023e6950dfaa8aca03088398c9c9852e418f9b9ef5ea0c2c7f9e8",
   "last_commit_sha": "a5c9d23ebff55d4dcbdbeb6cbe66a8544eb3deb3",
   "profile": {
     "login": "Xviizyk",
@@ -45,7 +45,7 @@
     "stars": 2,
     "forks": 0,
     "watchers": 2,
-    "size": 15721,
+    "size": 15730,
     "prs": 1,
     "issues": 0,
     "commits": 79
@@ -924,13 +924,13 @@
       "deployments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/deployments",
       "created_at": "2025-10-28T06:11:45Z",
       "updated_at": "2026-11-21T17:36:49Z",
-      "pushed_at": "2026-12-04T16:28:36Z",
+      "pushed_at": "2026-12-04T23:27:35Z",
       "git_url": "git://github.com/Xviizyk/Xviizyk.github.io.git",
       "ssh_url": "git@github.com:Xviizyk/Xviizyk.github.io.git",
       "clone_url": "https://github.com/Xviizyk/Xviizyk.github.io.git",
       "svn_url": "https://github.com/Xviizyk/Xviizyk.github.io",
       "homepage": "https://xviizyk.github.io/",
-      "size": 463,
+      "size": 472,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -973,19 +973,19 @@
     }
   ],
   "languages": {
-    "Python": 190006,
-    "Shell": 8331,
-    "Batchfile": 4082,
     "C#": 374121,
-    "GDShader": 273,
+    "C++": 119558,
+    "CMake": 65740,
     "JavaScript": 592245,
     "Go": 270786,
+    "Python": 190006,
     "PowerShell": 11522,
-    "C++": 119558,
     "HTML": 20343,
-    "CMake": 65740,
-    "Java": 3299,
-    "CSS": 16634
+    "Shell": 8331,
+    "Batchfile": 4082,
+    "GDShader": 273,
+    "CSS": 16634,
+    "Java": 3299
   },
   "recent_commits": [
     {
@@ -2914,6 +2914,11 @@
       "date": "2026-12-04",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0,
+      "level": 0
     }
   ],
   "projects": [
@@ -3517,13 +3522,13 @@
         "deployments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/deployments",
         "created_at": "2025-10-28T06:11:45Z",
         "updated_at": "2026-11-21T17:36:49Z",
-        "pushed_at": "2026-12-04T16:28:36Z",
+        "pushed_at": "2026-12-04T23:27:35Z",
         "git_url": "git://github.com/Xviizyk/Xviizyk.github.io.git",
         "ssh_url": "git@github.com:Xviizyk/Xviizyk.github.io.git",
         "clone_url": "https://github.com/Xviizyk/Xviizyk.github.io.git",
         "svn_url": "https://github.com/Xviizyk/Xviizyk.github.io",
         "homepage": "https://xviizyk.github.io/",
-        "size": 463,
+        "size": 472,
         "stargazers_count": 0,
         "watchers_count": 0,
         "language": "JavaScript",
@@ -3565,6 +3570,88 @@
         }
       },
       "commits": [
+        {
+          "sha": "dca8a183d83c117063686bf968c1413711c6f30f",
+          "node_id": "C_kwDOQKhFy9oAKGRjYThhMTgzZDgzYzExNzA2MzY4NmJmOTY4YzE0MTM3MTFjNmYzMGY",
+          "commit": {
+            "author": {
+              "name": "github-actions[bot]",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "date": "2026-12-04T23:27:34Z"
+            },
+            "committer": {
+              "name": "github-actions[bot]",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "date": "2026-12-04T23:27:34Z"
+            },
+            "message": "chore: update data.json",
+            "tree": {
+              "sha": "10270e2cbf6fdb9583f45d22002ca1fb543d3d40",
+              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/trees/10270e2cbf6fdb9583f45d22002ca1fb543d3d40"
+            },
+            "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/commits/dca8a183d83c117063686bf968c1413711c6f30f",
+            "comment_count": 0,
+            "verification": {
+              "verified": false,
+              "reason": "unsigned",
+              "signature": null,
+              "payload": null,
+              "verified_at": null
+            }
+          },
+          "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/dca8a183d83c117063686bf968c1413711c6f30f",
+          "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/dca8a183d83c117063686bf968c1413711c6f30f",
+          "comments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/dca8a183d83c117063686bf968c1413711c6f30f/comments",
+          "author": {
+            "login": "github-actions[bot]",
+            "id": 41898282,
+            "node_id": "MDM6Qm90NDE4OTgyODI=",
+            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+            "html_url": "https://github.com/apps/github-actions",
+            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+            "type": "Bot",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "committer": {
+            "login": "github-actions[bot]",
+            "id": 41898282,
+            "node_id": "MDM6Qm90NDE4OTgyODI=",
+            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+            "html_url": "https://github.com/apps/github-actions",
+            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+            "type": "Bot",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "parents": [
+            {
+              "sha": "893d8f833209bd0d4fd9c76dc36c0c7a6a02bbf9",
+              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/893d8f833209bd0d4fd9c76dc36c0c7a6a02bbf9",
+              "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/893d8f833209bd0d4fd9c76dc36c0c7a6a02bbf9"
+            }
+          ]
+        },
         {
           "sha": "893d8f833209bd0d4fd9c76dc36c0c7a6a02bbf9",
           "node_id": "C_kwDOQKhFy9oAKDg5M2Q4ZjgzMzIwOWJkMGQ0ZmQ5Yzc2ZGMzNmMwYzdhNmEwMmJiZjk",
@@ -3890,88 +3977,6 @@
               "sha": "b16acea753e97e0d9991b23c9757539e9e4e8e08",
               "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/b16acea753e97e0d9991b23c9757539e9e4e8e08",
               "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/b16acea753e97e0d9991b23c9757539e9e4e8e08"
-            }
-          ]
-        },
-        {
-          "sha": "b16acea753e97e0d9991b23c9757539e9e4e8e08",
-          "node_id": "C_kwDOQKhFy9oAKGIxNmFjZWE3NTNlOTdlMGQ5OTkxYjIzYzk3NTc1MzllOWU0ZThlMDg",
-          "commit": {
-            "author": {
-              "name": "github-actions[bot]",
-              "email": "41898282+github-actions[bot]@users.noreply.github.com",
-              "date": "2026-12-01T11:46:23Z"
-            },
-            "committer": {
-              "name": "github-actions[bot]",
-              "email": "41898282+github-actions[bot]@users.noreply.github.com",
-              "date": "2026-12-01T11:46:23Z"
-            },
-            "message": "chore: update data.json",
-            "tree": {
-              "sha": "5b53fc870d9fb82f8563b00b14e003b65e816b0b",
-              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/trees/5b53fc870d9fb82f8563b00b14e003b65e816b0b"
-            },
-            "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/commits/b16acea753e97e0d9991b23c9757539e9e4e8e08",
-            "comment_count": 0,
-            "verification": {
-              "verified": false,
-              "reason": "unsigned",
-              "signature": null,
-              "payload": null,
-              "verified_at": null
-            }
-          },
-          "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/b16acea753e97e0d9991b23c9757539e9e4e8e08",
-          "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/b16acea753e97e0d9991b23c9757539e9e4e8e08",
-          "comments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/b16acea753e97e0d9991b23c9757539e9e4e8e08/comments",
-          "author": {
-            "login": "github-actions[bot]",
-            "id": 41898282,
-            "node_id": "MDM6Qm90NDE4OTgyODI=",
-            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-            "html_url": "https://github.com/apps/github-actions",
-            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-            "type": "Bot",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "committer": {
-            "login": "github-actions[bot]",
-            "id": 41898282,
-            "node_id": "MDM6Qm90NDE4OTgyODI=",
-            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-            "html_url": "https://github.com/apps/github-actions",
-            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-            "type": "Bot",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "parents": [
-            {
-              "sha": "da05e9e2c8eaa7cc37129a5cc5456af4ab6faeeb",
-              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/da05e9e2c8eaa7cc37129a5cc5456af4ab6faeeb",
-              "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/da05e9e2c8eaa7cc37129a5cc5456af4ab6faeeb"
             }
           ]
         }
@@ -6451,5 +6456,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-04T23:27:34.530Z"
+  "updated_at": "2026-12-05T04:38:36.143Z"
 }
