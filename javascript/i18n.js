@@ -6,7 +6,7 @@ class I18n {
     this.apply(false);
   }
 
-  t(k) { return this.dict[this.lang][k] || k; }
+  t(k) { return this.dict[this.lang][k] ?? k; }
 
   toggle() {
     this.lang = this.lang === 'ru' ? 'en' : 'ru';
@@ -27,8 +27,9 @@ class I18n {
       }
     });
     document.documentElement.lang = this.lang;
-    const btn = document.getElementById('langToggle');
-    if (btn) btn.textContent = this.lang.toUpperCase();
+    document.querySelectorAll('.js-lang-toggle').forEach((btn) => {
+      btn.textContent = this.lang.toUpperCase();
+    });
   }
 
   animateTo(el, text) {
@@ -79,9 +80,16 @@ class I18n {
     const cur = el.textContent;
     if (cur === target) return;
 
+    const prevMinH = el.style.minHeight;
+    const curHeight = el.getBoundingClientRect().height;
+    if (curHeight > 0) el.style.minHeight = `${curHeight}px`;
+
     const curLines = this.getVisualLines(el, cur);
     const targetLines = this.getVisualLines(el, target);
-    if (!alive()) return;
+    if (!alive()) {
+      el.style.minHeight = prevMinH;
+      return;
+    }
 
     const totalLines = Math.max(curLines.length, targetLines.length);
 
@@ -103,36 +111,37 @@ class I18n {
 
     if (alive()) {
       el.textContent = target;
+      el.style.minHeight = prevMinH;
     }
   }
 
   async animateLine(el, cur, target, alive) {
     const maxLen = Math.max(cur.length, target.length, 20);
-    const speed = Math.max(0.5, 35 / maxLen);
+    const speed = Math.max(0.35, 24 / maxLen);
     const chars = cur.split('');
 
     while (chars.length) {
       if (!alive()) return;
       chars.pop();
       el.textContent = chars.join('');
-      await this.sleep(this.rand(6, 16) * speed);
+      await this.sleep(this.rand(5, 13) * speed);
     }
 
     const t = target.split('');
     for (let i = 0; i < t.length; i++) {
       if (!alive()) return;
-      if (Math.random() < 0.07 && i > 0) {
+      if (Math.random() < 0.06 && i > 0) {
         chars.push(this.glitch());
         el.textContent = chars.join('');
-        await this.sleep(this.rand(20, 60) * speed);
+        await this.sleep(this.rand(18, 45) * speed);
         if (!alive()) return;
         chars.pop();
         el.textContent = chars.join('');
-        await this.sleep(this.rand(12, 35) * speed);
+        await this.sleep(this.rand(10, 26) * speed);
       }
       chars.push(t[i]);
       el.textContent = chars.join('');
-      await this.sleep((Math.random() < 0.08 ? this.rand(45, 100) : this.rand(10, 28)) * speed);
+      await this.sleep((Math.random() < 0.06 ? this.rand(35, 75) : this.rand(8, 22)) * speed);
     }
 
     if (alive()) el.textContent = target;
@@ -151,9 +160,13 @@ const translations = {
     tab_projects: 'Проекты',
     tab_art: 'Художество',
     recent_commits: 'Последние коммиты',
+    updated_at: 'Обновлено',
     graph_title: 'Граф активности',
     graph_less: 'Меньше',
     graph_more: 'Больше',
+    graph_click_hint: 'Нажмите на день для деталей',
+    months: ['Янв', 'Фев', 'Мар', 'Апр', 'Май', 'Июн', 'Июл', 'Авг', 'Сен', 'Окт', 'Ноя', 'Дек'],
+    weekdays: ['Пн', '', 'Ср', '', 'Пт', '', ''],
     about_title: 'Это я — ИксВизик!',
     about_subtitle: 'Приветик!',
     about_p1: 'Привет! Я ИксВизик (Xviizyk) — разработчик, дизайнер и начинающий художник.',
@@ -167,17 +180,15 @@ const translations = {
     about_skills: 'Скилы',
     about_links: 'Ссылки',
     about_engines: 'Игровые движки',
-    gh_joined: 'Присоединился',
-    gh_years_ago: 'лет назад',
-    gh_followed_by: 'Подписчиков',
-    gh_contributed_to: 'Вклад в',
+    gh_since: 'На GitHub с',
+    gh_followed_by: 'подписчиков',
     gh_repos: 'репозиториев',
     gh_activity: 'Активность',
     gh_commits: 'Коммитов',
     gh_prs: 'Пулл-реквестов',
     gh_issues: 'Ишью',
     gh_repos_title: 'Репозитории',
-    gh_stars: 'Звезд',
+    gh_stars: 'Звёзд',
     gh_forks: 'Форков',
     gh_watchers: 'Наблюдателей',
     gh_size: 'Размер',
@@ -188,7 +199,13 @@ const translations = {
     gh_days: 'дней',
     gh_highest_day: 'Максимум за день',
     gh_average_day: 'В среднем',
-    art_empty: 'Упс, здесь ещё ничего нет...'
+    copied: 'Скопировано!',
+    no_commits: 'Коммитов пока нет',
+    unavailable: 'Недоступно',
+    no_projects: 'Публичных репозиториев пока нет',
+    load_error: 'Не удалось загрузить данные',
+    art_empty: 'Упс, здесь ещё ничего нет...',
+    art_empty_hint: 'Рисовать я только начинаю, так что первые работы появятся здесь позже.'
   },
   en: {
     xviizyk: 'Xviizyk',
@@ -197,9 +214,13 @@ const translations = {
     tab_projects: 'Projects',
     tab_art: 'Artwork',
     recent_commits: 'Recent Commits',
+    updated_at: 'Updated',
     graph_title: 'Activity Graph',
     graph_less: 'Less',
     graph_more: 'More',
+    graph_click_hint: 'Click a day for details',
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    weekdays: ['Mon', '', 'Wed', '', 'Fri', '', ''],
     about_title: "It's Me — Xviizyk!",
     about_subtitle: 'Hey there!',
     about_p1: "Hi! I'm Xviizyk — a developer, designer, and aspiring artist.",
@@ -213,10 +234,8 @@ const translations = {
     about_skills: 'Skills',
     about_links: 'Links',
     about_engines: 'Game engines',
-    gh_joined: 'Joined',
-    gh_years_ago: 'years ago',
-    gh_followed_by: 'Followers',
-    gh_contributed_to: 'Contributed to',
+    gh_since: 'On GitHub since',
+    gh_followed_by: 'followers',
     gh_repos: 'repositories',
     gh_activity: 'Activity',
     gh_commits: 'Commits',
@@ -234,7 +253,13 @@ const translations = {
     gh_days: 'days',
     gh_highest_day: 'Most Active Day',
     gh_average_day: 'Daily Average',
-    art_empty: 'Oops, nothing here yet...'
+    copied: 'Copied!',
+    no_commits: 'No commits yet',
+    unavailable: 'Unavailable',
+    no_projects: 'No public repositories yet',
+    load_error: 'Failed to load data',
+    art_empty: 'Oops, nothing here yet...',
+    art_empty_hint: "I'm just starting out with drawing, so artwork will appear here later."
   },
 };
 

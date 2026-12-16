@@ -7,30 +7,38 @@
   <link rel="icon" href="https://github.com/Xviizyk.png" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <aside class="sidebar">
-  <div class="brand">
-    <span class="brand-mark" aria-hidden="true"></span>
-    <h1 class="name" data-i18n="xviizyk">Xviizyk</h1>
+  <div class="sidebar-top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <h1 class="name" data-i18n="xviizyk">ИксВизик</h1>
+    </div>
+    <div class="sidebar-actions-mobile">
+      <button class="theme-toggle js-lang-toggle" type="button" aria-label="Switch language">RU</button>
+      <button class="theme-toggle js-theme-toggle" type="button" aria-label="Toggle theme">
+        <span class="icon icon-theme"></span>
+      </button>
+    </div>
   </div>
 
-  <nav class="tabs">
-    <button class="tab active" data-tab="activity">
+  <nav class="tabs" role="tablist">
+    <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="activity">
       <span class="icon icon-activity"></span>
       <span data-i18n="tab_activity">Активность</span>
     </button>
-    <button class="tab" data-tab="about">
+    <button class="tab" type="button" role="tab" aria-selected="false" data-tab="about">
       <span class="icon icon-user"></span>
       <span data-i18n="tab_about">Обо мне</span>
     </button>
-    <button class="tab" data-tab="projects">
+    <button class="tab" type="button" role="tab" aria-selected="false" data-tab="projects">
       <span class="icon icon-folder"></span>
       <span data-i18n="tab_projects">Проекты</span>
     </button>
-    <button class="tab" data-tab="art">
+    <button class="tab" type="button" role="tab" aria-selected="false" data-tab="art">
       <span class="icon icon-palette"></span>
       <span data-i18n="tab_art">Художество</span>
     </button>
@@ -38,8 +46,8 @@
 
   <footer class="sidebar-footer">
     <div class="sidebar-actions">
-      <button class="theme-toggle" id="langToggle">RU</button>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <button class="theme-toggle js-lang-toggle" id="langToggle" type="button" aria-label="Switch language">RU</button>
+      <button class="theme-toggle js-theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
         <span class="icon icon-theme"></span>
       </button>
     </div>
@@ -49,7 +57,12 @@
 
 <main class="content">
 
-  <section class="panel active" data-panel="activity">
+  <section class="panel active" data-panel="activity" role="tabpanel">
+    <div class="panel-head">
+      <span class="label">01 / Activity</span>
+      <span class="panel-updated" id="updatedAt"></span>
+    </div>
+
     <div class="activity-hero">
       <aside class="hero-profile">
         <div class="avatar-ring">
@@ -57,16 +70,33 @@
         </div>
         <h2 class="profile-name">Xviizyk</h2>
         <p class="profile-bio" id="profileBio">Loading...</p>
+        <div class="profile-meta">
+          <span class="profile-badge">
+            <span class="icon icon-clock"></span>
+            <span data-i18n="gh_since">На GitHub с</span>
+            <strong id="gh-joined">...</strong>
+          </span>
+          <span class="profile-badge">
+            <span class="icon icon-user"></span>
+            <strong id="gh-followers">...</strong>
+            <span data-i18n="gh_followed_by">подписчиков</span>
+          </span>
+          <span class="profile-badge">
+            <span class="icon icon-folder"></span>
+            <strong id="gh-repos-count">...</strong>
+            <span data-i18n="gh_repos">репозиториев</span>
+          </span>
+        </div>
       </aside>
 
       <div class="hero-commits">
         <header class="commits-head">
           <h3 id="commitsTitle" data-i18n="recent_commits">Последние коммиты</h3>
           <div class="commits-actions">
-            <button class="icon-btn" id="recentBtn" title="Back to recent">
+            <button class="icon-btn" id="recentBtn" type="button" title="Refresh" aria-label="Refresh commits">
               <span class="icon icon-refresh"></span>
             </button>
-            <a class="icon-btn" href="https://github.com/Xviizyk" target="_blank" rel="noopener">
+            <a class="icon-btn" href="https://github.com/Xviizyk" target="_blank" rel="noopener" aria-label="GitHub profile">
               <span class="icon icon-github"></span>
             </a>
           </div>
@@ -80,26 +110,48 @@
     <div class="github-stats-grid">
       <div class="gh-col">
         <div class="gh-section">
-          <div class="gh-row"><span class="icon icon-clock"></span><span data-i18n="gh_joined">Присоединился</span><span id="gh-joined">...</span><span data-i18n="gh_years_ago">лет назад</span></div>
-          <div class="gh-row"><span class="icon icon-user"></span><span data-i18n="gh_followed_by">Подписчиков</span><strong id="gh-followers">...</strong></div>
-          <div class="gh-row"><span class="icon icon-folder"></span><span data-i18n="gh_contributed_to">Вклад в</span><strong id="gh-repos-count">...</strong><span data-i18n="gh_repos">репозиториев</span></div>
-        </div>
-        <div class="gh-section">
           <h4 class="gh-title"><span class="icon icon-activity"></span><span data-i18n="gh_activity">Активность</span></h4>
-          <div class="gh-row"><span class="icon icon-commit"></span><strong id="gh-commits">...</strong><span data-i18n="gh_commits">Коммитов</span></div>
-          <div class="gh-row"><span class="icon icon-link"></span><strong id="gh-prs">...</strong><span data-i18n="gh_prs">Пулл-реквестов</span></div>
-          <div class="gh-row"><span class="icon icon-mail"></span><strong id="gh-issues">...</strong><span data-i18n="gh_issues">Ишью</span></div>
+          <div class="gh-kpis">
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-commits">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-commit"></span><span data-i18n="gh_commits">Коммитов</span></span>
+            </div>
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-prs">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-link"></span><span data-i18n="gh_prs">Пулл-реквестов</span></span>
+            </div>
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-issues">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-mail"></span><span data-i18n="gh_issues">Ишью</span></span>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="gh-col">
+
         <div class="gh-section">
           <h4 class="gh-title"><span class="icon icon-folder"></span><span data-i18n="gh_repos_title">Репозитории</span></h4>
-          <div class="gh-row"><span class="icon icon-star"></span><strong id="gh-stars">...</strong><span data-i18n="gh_stars">Звезд</span></div>
-          <div class="gh-row"><span class="icon icon-fork"></span><strong id="gh-forks">...</strong><span data-i18n="gh_forks">Форков</span></div>
-          <div class="gh-row"><span class="icon icon-eye"></span><strong id="gh-watchers">...</strong><span data-i18n="gh_watchers">Наблюдателей</span></div>
-          <div class="gh-row"><span class="icon icon-database"></span><strong id="gh-size">...</strong><span data-i18n="gh_size">Размер</span></div>
+          <div class="gh-kpis gh-kpis-4">
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-stars">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-star"></span><span data-i18n="gh_stars">Звёзд</span></span>
+            </div>
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-forks">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-fork"></span><span data-i18n="gh_forks">Форков</span></span>
+            </div>
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-watchers">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-eye"></span><span data-i18n="gh_watchers">Наблюдателей</span></span>
+            </div>
+            <div class="gh-kpi">
+              <strong class="gh-kpi-val" id="gh-size">...</strong>
+              <span class="gh-kpi-label"><span class="icon icon-database"></span><span data-i18n="gh_size">Размер</span></span>
+            </div>
+          </div>
         </div>
-        <div class="gh-section">
+      </div>
+
+      <div class="gh-col">
+        <div class="gh-section" style="height: 100%;">
           <h4 class="gh-title"><span class="icon icon-chart"></span><span data-i18n="gh_languages">Языки</span></h4>
           <p class="gh-subtitle" data-i18n="gh_most_used">Самые используемые</p>
           <div class="lang-bar" id="lang-bar"></div>
@@ -111,9 +163,16 @@
     <div class="graph-block">
       <header class="graph-head">
         <h3 data-i18n="graph_title">Граф активности</h3>
+        <span class="graph-day-info" id="graphDayInfo" data-i18n="graph_click_hint">Нажмите на день для деталей</span>
       </header>
       <div class="graph-wrap">
-        <div class="graph" id="graph"><div class="commit-loading">Loading graph...</div></div>
+        <div class="graph-layout">
+          <div class="graph-months" id="graphMonths" aria-hidden="true"></div>
+          <div class="graph-body">
+            <div class="graph-weekdays" id="graphWeekdays" aria-hidden="true"></div>
+            <div class="graph" id="graph"><div class="commit-loading">Loading graph...</div></div>
+          </div>
+        </div>
       </div>
       <div class="graph-legend">
         <span data-i18n="graph_less">Меньше</span>
@@ -133,21 +192,24 @@
     </div>
   </section>
 
-  <section class="panel" data-panel="about">
+  <section class="panel" data-panel="about" role="tabpanel">
     <div class="panel-head"><span class="label">02 / About</span></div>
     <div class="about-content">
       <div class="about-lead-block">
-        <h2 class="about-title" data-i18n="about_title">Это - Я, ИксВизик!</h2>
+        <h2 class="about-title" data-i18n="about_title">Это я — ИксВизик!</h2>
         <h3 class="about-subtitle" data-i18n="about_subtitle">Приветик!</h3>
-        <p class="about-text" data-i18n="about_p1"></p>
-        <p class="about-text" data-i18n="about_p2"></p>
+        <span class="about-role" data-i18n="about_p2">Бэкенд-разработчик · инди-разработчик</span>
+        <p class="about-text about-text-lead" data-i18n="about_p1"></p>
         <p class="about-text" data-i18n="about_p3"></p>
         <p class="about-text" data-i18n="about_p4"></p>
         <p class="about-text" data-i18n="about_p5"></p>
-        <p class="about-text" data-i18n="about_p6"></p>
-        <p class="about-text" data-i18n="about_p7"></p>
-        <p class="about-text" data-i18n="about_p8"></p>
+        <div class="about-callout">
+          <p class="about-text" data-i18n="about_p6"></p>
+          <p class="about-text" data-i18n="about_p7"></p>
+        </div>
+        <p class="about-text about-note" data-i18n="about_p8"></p>
       </div>
+
       <div class="about-grid">
         <div class="about-card">
           <div class="about-icon"><span class="icon icon-chart"></span></div>
@@ -162,42 +224,78 @@
             <span class="skill">Gamedesign</span>
           </div>
         </div>
-        <div class="about-card">
-          <div class="about-icon"><span class="icon icon-link"></span></div>
-          <h3 class="about-card-title" data-i18n="about_links">Ссылки</h3>
-          <ul class="about-links">
-            <li><a href="https://discord.com/users/726043561694461984" target="_blank"><span class="icon icon-discord"></span><span>Xviizyk</span></a></li>
-            <li><a href="https://github.com/Xviizyk" target="_blank" rel="noopener"><span class="icon icon-github"></span><span>Xviizyk</span></a></li>
-            <li><a href="mailto:Xviizyk@gmail.com"><span class="icon icon-mail"></span><span>Xviizyk@gmail.com</span></a></li>
-          </ul>
-        </div>
+
         <div class="about-card">
           <div class="about-icon"><span class="icon icon-engine"></span></div>
-          <h3 class="about-card-title" data-i18n="about_engines">Движки</h3>
-          <div class="engines-skills">
+          <h3 class="about-card-title" data-i18n="about_engines">Игровые движки</h3>
+          <div class="skill-tags">
             <span class="skill">Godot</span>
             <span class="skill">Unreal Engine</span>
             <span class="skill">Unity</span>
           </div>
+        </div>
+
+        <div class="about-card">
+          <div class="about-icon"><span class="icon icon-link"></span></div>
+          <h3 class="about-card-title" data-i18n="about_links">Ссылки</h3>
+          <ul class="about-links">
+            <li class="about-link-row">
+              <a href="https://discord.com/users/726043561694461984" target="_blank" rel="noopener">
+                <span class="icon icon-discord"></span><span>Xviizyk</span>
+              </a>
+              <button class="copy-btn" type="button" data-copy="Xviizyk" aria-label="Copy Discord">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </li>
+            <li class="about-link-row">
+              <a href="https://github.com/Xviizyk" target="_blank" rel="noopener">
+                <span class="icon icon-github"></span><span>Xviizyk</span>
+              </a>
+            </li>
+            <li class="about-link-row">
+              <a href="mailto:Xviizyk@gmail.com">
+                <span class="icon icon-mail"></span><span>Xviizyk@gmail.com</span>
+              </a>
+              <button class="copy-btn" type="button" data-copy="Xviizyk@gmail.com" aria-label="Copy Email">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="panel" data-panel="projects">
+  <section class="panel" data-panel="projects" role="tabpanel">
     <div class="panel-head"><span class="label">03 / Projects</span></div>
     <div class="project-grid" id="projectGrid">
       <div class="commit-loading">Loading projects...</div>
     </div>
   </section>
 
-  <section class="panel" data-panel="art">
+  <section class="panel" data-panel="art" role="tabpanel">
     <div class="panel-head"><span class="label">04 / Art</span></div>
     <div class="art-gallery" id="artGallery"></div>
   </section>
 
 </main>
+
+<div class="graph-tooltip" id="graphTooltip" role="tooltip"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-btn lightbox-close" id="lbClose" type="button" aria-label="Close">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <button class="lightbox-btn lightbox-prev" id="lbPrev" type="button" aria-label="Previous">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+  </button>
+  <img class="lightbox-img" id="lbImg" src="" alt="">
+  <button class="lightbox-btn lightbox-next" id="lbNext" type="button" aria-label="Next">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+  </button>
+  <div class="lightbox-counter" id="lbCounter"></div>
+</div>
 
 <script src="javascript/i18n.js"></script>
 <script src="javascript/script.js"></script>

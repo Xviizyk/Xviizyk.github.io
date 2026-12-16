@@ -56,14 +56,19 @@ async function main() {
 
   const languages = {};
 
-  await Promise.all(repos.slice(0, 10).map(async repo => {
-    try {
-      const data = await gh(`/repos/${repo.full_name}/languages`);
-      for (const [name, bytes] of Object.entries(data)) {
-        languages[name] = (languages[name] || 0) + bytes;
-      }
-    } catch {}
-  }));
+  await Promise.all(
+    repos
+      .filter(r => !r.fork)
+      .slice(0, 20)
+      .map(async repo => {
+        try {
+          const data = await gh(`/repos/${repo.full_name}/languages`);
+          for (const [name, bytes] of Object.entries(data)) {
+            languages[name] = (languages[name] || 0) + bytes;
+          }
+        } catch {}
+      })
+  );
 
   const projects = await Promise.all(
     [...repos]
@@ -124,7 +129,7 @@ async function main() {
 
     repos,
     languages,
-    recent_commits: recentCommits.map(({ url, repo, message }) => ({ url, repo, message })),
+    recent_commits: recentCommits.map(({ url, repo, message, date }) => ({ url, repo, message, date })),
 
     contributions: (contrib.contributions || []).map(d => ({
       date: d.date,
