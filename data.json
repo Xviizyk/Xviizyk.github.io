@@ -1,6 +1,6 @@
 {
-  "activity_hash": "dc5415d2b81d3ec5216fc4f773afbb3fdd0a231499846bec94ff7a4f48ab507b",
-  "last_commit_sha": "625d3964ef52f1f6f46bd12688eca500b408d177",
+  "activity_hash": "6e5d5fddfbde7ee8648e324ab081e22b0e45e8f423152c801b75ec770a3ee42d",
+  "last_commit_sha": "0b1b14f19bf14eee09126c49f7536efbd4286cb2",
   "profile": {
     "login": "Xviizyk",
     "id": 207148662,
@@ -45,10 +45,10 @@
     "stars": 2,
     "forks": 0,
     "watchers": 2,
-    "size": 17187,
+    "size": 17225,
     "prs": 1,
     "issues": 0,
-    "commits": 82
+    "commits": 83
   },
   "repos": [
     {
@@ -120,7 +120,7 @@
       "deployments_url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/deployments",
       "created_at": "2026-12-11T11:57:40Z",
       "updated_at": "2026-12-25T07:21:09Z",
-      "pushed_at": "2026-12-25T07:21:04Z",
+      "pushed_at": "2026-12-26T05:59:51Z",
       "git_url": "git://github.com/Xviizyk/AlternativeLanguage.git",
       "ssh_url": "git@github.com:Xviizyk/AlternativeLanguage.git",
       "clone_url": "https://github.com/Xviizyk/AlternativeLanguage.git",
@@ -1034,13 +1034,13 @@
       "deployments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/deployments",
       "created_at": "2025-10-28T06:11:45Z",
       "updated_at": "2026-11-21T17:36:49Z",
-      "pushed_at": "2026-12-25T20:32:25Z",
+      "pushed_at": "2026-12-26T00:31:43Z",
       "git_url": "git://github.com/Xviizyk/Xviizyk.github.io.git",
       "ssh_url": "git@github.com:Xviizyk/Xviizyk.github.io.git",
       "clone_url": "https://github.com/Xviizyk/Xviizyk.github.io.git",
       "svn_url": "https://github.com/Xviizyk/Xviizyk.github.io",
       "homepage": "https://xviizyk.github.io/",
-      "size": 364,
+      "size": 402,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1084,19 +1084,25 @@
   ],
   "languages": {
     "C#": 374121,
+    "GDShader": 273,
     "Python": 138495,
     "Shell": 13343,
     "Batchfile": 7006,
-    "GDShader": 273,
+    "JavaScript": 36268,
+    "C": 1041,
     "Java": 3299,
     "CSS": 24635,
-    "JavaScript": 36268,
     "HTML": 14687,
     "C++": 108472,
-    "CMake": 65740,
-    "C": 1041
+    "CMake": 65740
   },
   "recent_commits": [
+    {
+      "url": "https://github.com/Xviizyk/AlternativeLanguage/commit/0b1b14f19bf14eee09126c49f7536efbd4286cb2",
+      "repo": "Xviizyk/AlternativeLanguage",
+      "message": "Add ALGPU, make terminale more beautiful, fix a lot of bugs",
+      "date": "2026-12-26T05:59:11Z"
+    },
     {
       "url": "https://github.com/Xviizyk/AlternativeLanguage/commit/625d3964ef52f1f6f46bd12688eca500b408d177",
       "repo": "Xviizyk/AlternativeLanguage",
@@ -1180,1871 +1186,9 @@
       "repo": "Xviizyk/FineScaler",
       "message": "Create basic screen",
       "date": "2026-11-01T16:08:34Z"
-    },
-    {
-      "url": "https://github.com/Xviizyk/FineScaler/commit/885fc23b71d6d9050c4beea1f9a53418af5467e1",
-      "repo": "Xviizyk/FineScaler",
-      "message": "Add build script for GitHub Actions (building for Windows and Ubuntu with build number counter)",
-      "date": "2026-11-01T17:51:25.000+03:00"
     }
   ],
-  "contributions": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-31",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-31",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-07",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-02-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-22",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-02-23",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-02-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-26",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-02-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-02-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-05",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-03-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-07",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-03-08",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-03-09",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-03-10",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-03-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-13",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-03-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-17",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-03-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-19",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-03-20",
-      "count": 18,
-      "level": 2
-    },
-    {
-      "date": "2026-03-21",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-03-22",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-03-23",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-03-24",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-03-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-03-31",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-05",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-04-06",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-04-07",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-04-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-11",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-04-12",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-04-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-04-18",
-      "count": 7,
-      "level": 1
-    },
-    {
-      "date": "2026-04-19",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-04-20",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-04-21",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-04-22",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-04-23",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-04-24",
-      "count": 24,
-      "level": 3
-    },
-    {
-      "date": "2026-04-25",
-      "count": 13,
-      "level": 2
-    },
-    {
-      "date": "2026-04-26",
-      "count": 14,
-      "level": 2
-    },
-    {
-      "date": "2026-04-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-04-28",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-04-29",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-04-30",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-05-01",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-02",
-      "count": 11,
-      "level": 2
-    },
-    {
-      "date": "2026-05-03",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2026-05-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-08",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-05-09",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-10",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-11",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-12",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-05-13",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-14",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-05-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-16",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-05-17",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2026-05-18",
-      "count": 7,
-      "level": 1
-    },
-    {
-      "date": "2026-05-19",
-      "count": 11,
-      "level": 2
-    },
-    {
-      "date": "2026-05-20",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2026-05-21",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-22",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-23",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-05-24",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-25",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-26",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-28",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-29",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-05-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-31",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-06-01",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-06-02",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-06-03",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-06-04",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-06-05",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-06-06",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-06-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-11",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-06-12",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-06-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-14",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-06-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-26",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-06-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-06-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-15",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-07-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-07-31",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-26",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-08-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-08-31",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-03",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-09-04",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-09-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-06",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-09-07",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-08",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-16",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-09-17",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-09-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-19",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-20",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-09-25",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-26",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-28",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-09-29",
-      "count": 14,
-      "level": 2
-    },
-    {
-      "date": "2026-09-30",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-10-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-10-02",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-10-03",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-04",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-05",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-10-06",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-07",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-10-08",
-      "count": 24,
-      "level": 3
-    },
-    {
-      "date": "2026-10-09",
-      "count": 36,
-      "level": 4
-    },
-    {
-      "date": "2026-10-10",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-10-11",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-12",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-13",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-14",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-15",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-16",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-17",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-18",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-19",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2026-10-20",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-21",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-22",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-23",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-24",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-25",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-26",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-27",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-28",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-29",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-30",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-10-31",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-01",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2026-11-02",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-04",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-05",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-06",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-07",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-12",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-11-13",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-11-14",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-16",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-11-17",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2026-11-18",
-      "count": 10,
-      "level": 2
-    },
-    {
-      "date": "2026-11-19",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-20",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-23",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-24",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-25",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2026-11-26",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-02",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-11",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-13",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-16",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-21",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-12-25",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-12-26",
-      "count": 0,
-      "level": 0
-    }
-  ],
+  "contributions": [],
   "projects": [
     {
       "repo": {
@@ -3116,7 +1260,7 @@
         "deployments_url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/deployments",
         "created_at": "2026-12-11T11:57:40Z",
         "updated_at": "2026-12-25T07:21:09Z",
-        "pushed_at": "2026-12-25T07:21:04Z",
+        "pushed_at": "2026-12-26T05:59:51Z",
         "git_url": "git://github.com/Xviizyk/AlternativeLanguage.git",
         "ssh_url": "git@github.com:Xviizyk/AlternativeLanguage.git",
         "clone_url": "https://github.com/Xviizyk/AlternativeLanguage.git",
@@ -3158,6 +1302,88 @@
         }
       },
       "commits": [
+        {
+          "sha": "0b1b14f19bf14eee09126c49f7536efbd4286cb2",
+          "node_id": "C_kwDOWPdRxdoAKDBiMWIxNGYxOWJmMTRlZWUwOTEyNmM0OWY3NTM2ZWZiZDQyODZjYjI",
+          "commit": {
+            "author": {
+              "name": "Xviizyk",
+              "email": "artursarture@gmail.com",
+              "date": "2026-12-26T05:59:11Z"
+            },
+            "committer": {
+              "name": "Xviizyk",
+              "email": "artursarture@gmail.com",
+              "date": "2026-12-26T05:59:11Z"
+            },
+            "message": "Add ALGPU, make terminale more beautiful, fix a lot of bugs",
+            "tree": {
+              "sha": "073aeacc303ced3082fd8f0d1cd531ae62da8e93",
+              "url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/git/trees/073aeacc303ced3082fd8f0d1cd531ae62da8e93"
+            },
+            "url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/git/commits/0b1b14f19bf14eee09126c49f7536efbd4286cb2",
+            "comment_count": 0,
+            "verification": {
+              "verified": false,
+              "reason": "unsigned",
+              "signature": null,
+              "payload": null,
+              "verified_at": null
+            }
+          },
+          "url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/commits/0b1b14f19bf14eee09126c49f7536efbd4286cb2",
+          "html_url": "https://github.com/Xviizyk/AlternativeLanguage/commit/0b1b14f19bf14eee09126c49f7536efbd4286cb2",
+          "comments_url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/commits/0b1b14f19bf14eee09126c49f7536efbd4286cb2/comments",
+          "author": {
+            "login": "Xviizyk",
+            "id": 207148662,
+            "node_id": "U_kgDODFjWdg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/207148662?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Xviizyk",
+            "html_url": "https://github.com/Xviizyk",
+            "followers_url": "https://api.github.com/users/Xviizyk/followers",
+            "following_url": "https://api.github.com/users/Xviizyk/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Xviizyk/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Xviizyk/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Xviizyk/subscriptions",
+            "organizations_url": "https://api.github.com/users/Xviizyk/orgs",
+            "repos_url": "https://api.github.com/users/Xviizyk/repos",
+            "events_url": "https://api.github.com/users/Xviizyk/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Xviizyk/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "committer": {
+            "login": "Xviizyk",
+            "id": 207148662,
+            "node_id": "U_kgDODFjWdg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/207148662?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Xviizyk",
+            "html_url": "https://github.com/Xviizyk",
+            "followers_url": "https://api.github.com/users/Xviizyk/followers",
+            "following_url": "https://api.github.com/users/Xviizyk/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Xviizyk/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Xviizyk/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Xviizyk/subscriptions",
+            "organizations_url": "https://api.github.com/users/Xviizyk/orgs",
+            "repos_url": "https://api.github.com/users/Xviizyk/repos",
+            "events_url": "https://api.github.com/users/Xviizyk/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Xviizyk/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "parents": [
+            {
+              "sha": "625d3964ef52f1f6f46bd12688eca500b408d177",
+              "url": "https://api.github.com/repos/Xviizyk/AlternativeLanguage/commits/625d3964ef52f1f6f46bd12688eca500b408d177",
+              "html_url": "https://github.com/Xviizyk/AlternativeLanguage/commit/625d3964ef52f1f6f46bd12688eca500b408d177"
+            }
+          ]
+        },
         {
           "sha": "625d3964ef52f1f6f46bd12688eca500b408d177",
           "node_id": "C_kwDOWPdRxdoAKDYyNWQzOTY0ZWY1MmYxZjZmNDZiZDEyNjg4ZWNhNTAwYjQwOGQxNzc",
@@ -3836,13 +2062,13 @@
         "deployments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/deployments",
         "created_at": "2025-10-28T06:11:45Z",
         "updated_at": "2026-11-21T17:36:49Z",
-        "pushed_at": "2026-12-25T20:32:25Z",
+        "pushed_at": "2026-12-26T00:31:43Z",
         "git_url": "git://github.com/Xviizyk/Xviizyk.github.io.git",
         "ssh_url": "git@github.com:Xviizyk/Xviizyk.github.io.git",
         "clone_url": "https://github.com/Xviizyk/Xviizyk.github.io.git",
         "svn_url": "https://github.com/Xviizyk/Xviizyk.github.io",
         "homepage": "https://xviizyk.github.io/",
-        "size": 364,
+        "size": 402,
         "stargazers_count": 0,
         "watchers_count": 0,
         "language": "JavaScript",
@@ -3884,6 +2110,88 @@
         }
       },
       "commits": [
+        {
+          "sha": "b6337f9f40f79ca926692bdcb527141bf16a3295",
+          "node_id": "C_kwDOQKhFy9oAKGI2MzM3ZjlmNDBmNzljYTkyNjY5MmJkY2I1MjcxNDFiZjE2YTMyOTU",
+          "commit": {
+            "author": {
+              "name": "github-actions[bot]",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "date": "2026-12-26T00:31:42Z"
+            },
+            "committer": {
+              "name": "github-actions[bot]",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "date": "2026-12-26T00:31:42Z"
+            },
+            "message": "chore: update data.json",
+            "tree": {
+              "sha": "5cbbef1afd7fa91cf8d84629697e26782fb09129",
+              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/trees/5cbbef1afd7fa91cf8d84629697e26782fb09129"
+            },
+            "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/commits/b6337f9f40f79ca926692bdcb527141bf16a3295",
+            "comment_count": 0,
+            "verification": {
+              "verified": false,
+              "reason": "unsigned",
+              "signature": null,
+              "payload": null,
+              "verified_at": null
+            }
+          },
+          "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/b6337f9f40f79ca926692bdcb527141bf16a3295",
+          "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/b6337f9f40f79ca926692bdcb527141bf16a3295",
+          "comments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/b6337f9f40f79ca926692bdcb527141bf16a3295/comments",
+          "author": {
+            "login": "github-actions[bot]",
+            "id": 41898282,
+            "node_id": "MDM6Qm90NDE4OTgyODI=",
+            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+            "html_url": "https://github.com/apps/github-actions",
+            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+            "type": "Bot",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "committer": {
+            "login": "github-actions[bot]",
+            "id": 41898282,
+            "node_id": "MDM6Qm90NDE4OTgyODI=",
+            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+            "html_url": "https://github.com/apps/github-actions",
+            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+            "type": "Bot",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "parents": [
+            {
+              "sha": "c5f76364f518847479a25b40d422c9c64b3ae27d",
+              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/c5f76364f518847479a25b40d422c9c64b3ae27d",
+              "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/c5f76364f518847479a25b40d422c9c64b3ae27d"
+            }
+          ]
+        },
         {
           "sha": "c5f76364f518847479a25b40d422c9c64b3ae27d",
           "node_id": "C_kwDOQKhFy9oAKGM1Zjc2MzY0ZjUxODg0NzQ3OWEyNWI0MGQ0MjJjOWM2NGIzYWUyN2Q",
@@ -4209,88 +2517,6 @@
               "sha": "37eec02ff151c7043cee35d40031722ad80adb29",
               "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/37eec02ff151c7043cee35d40031722ad80adb29",
               "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/37eec02ff151c7043cee35d40031722ad80adb29"
-            }
-          ]
-        },
-        {
-          "sha": "37eec02ff151c7043cee35d40031722ad80adb29",
-          "node_id": "C_kwDOQKhFy9oAKDM3ZWVjMDJmZjE1MWM3MDQzY2VlMzVkNDAwMzE3MjJhZDgwYWRiMjk",
-          "commit": {
-            "author": {
-              "name": "github-actions[bot]",
-              "email": "41898282+github-actions[bot]@users.noreply.github.com",
-              "date": "2026-12-24T20:54:22Z"
-            },
-            "committer": {
-              "name": "github-actions[bot]",
-              "email": "41898282+github-actions[bot]@users.noreply.github.com",
-              "date": "2026-12-24T20:54:22Z"
-            },
-            "message": "chore: update data.json",
-            "tree": {
-              "sha": "366186f8977586859c55035dcc95fa5b8683f743",
-              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/trees/366186f8977586859c55035dcc95fa5b8683f743"
-            },
-            "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/git/commits/37eec02ff151c7043cee35d40031722ad80adb29",
-            "comment_count": 0,
-            "verification": {
-              "verified": false,
-              "reason": "unsigned",
-              "signature": null,
-              "payload": null,
-              "verified_at": null
-            }
-          },
-          "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/37eec02ff151c7043cee35d40031722ad80adb29",
-          "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/37eec02ff151c7043cee35d40031722ad80adb29",
-          "comments_url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/37eec02ff151c7043cee35d40031722ad80adb29/comments",
-          "author": {
-            "login": "github-actions[bot]",
-            "id": 41898282,
-            "node_id": "MDM6Qm90NDE4OTgyODI=",
-            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-            "html_url": "https://github.com/apps/github-actions",
-            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-            "type": "Bot",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "committer": {
-            "login": "github-actions[bot]",
-            "id": 41898282,
-            "node_id": "MDM6Qm90NDE4OTgyODI=",
-            "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-            "html_url": "https://github.com/apps/github-actions",
-            "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-            "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-            "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-            "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-            "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-            "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-            "type": "Bot",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "parents": [
-            {
-              "sha": "2fc8c73aab1a38e8241faf19c5e485e35f318bee",
-              "url": "https://api.github.com/repos/Xviizyk/Xviizyk.github.io/commits/2fc8c73aab1a38e8241faf19c5e485e35f318bee",
-              "html_url": "https://github.com/Xviizyk/Xviizyk.github.io/commit/2fc8c73aab1a38e8241faf19c5e485e35f318bee"
             }
           ]
         }
@@ -6770,5 +4996,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-26T00:31:42.916Z"
+  "updated_at": "2026-12-26T06:35:55.309Z"
 }
